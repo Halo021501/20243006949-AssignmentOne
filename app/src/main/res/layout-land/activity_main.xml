@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"
+            android:scaleType="centerCrop"
+            android:tint="@color/banner_shade"
+            android:tintMode="src_atop"
+            android:src="@drawable/img_main_banner" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/welcome"
+                android:textColor="@android:color/white"
+                android:textSize="40sp" />
+        </ScrollView>
+    </FrameLayout>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:columnCount="4"
+        android:rowCount="1">
+
+        <LinearLayout style="@style/TopicCell">
+
+            <ImageButton
+                android:id="@+id/facilities_button"
+                style="@style/TopicButton"
+                android:contentDescription="@string/facilities"
+                android:src="@drawable/img_btn_facilities" />
+
+            <TextView
+                style="@style/TopicLabel"
+                android:text="@string/facilities" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/TopicCell">
+
+            <ImageButton
+                android:id="@+id/events_button"
+                style="@style/TopicButton"
+                android:contentDescription="@string/events"
+                android:src="@drawable/img_btn_events" />
+
+            <TextView
+                style="@style/TopicLabel"
+                android:text="@string/events" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/TopicCell">
+
+            <ImageButton
+                android:id="@+id/clubs_button"
+                style="@style/TopicButton"
+                android:contentDescription="@string/clubs"
+                android:src="@drawable/img_btn_clubs" />
+
+            <TextView
+                style="@style/TopicLabel"
+                android:text="@string/clubs" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/TopicCell">
+
+            <ImageButton
+                android:id="@+id/support_button"
+                style="@style/TopicButton"
+                android:contentDescription="@string/support"
+                android:src="@drawable/img_btn_support" />
+
+            <TextView
+                style="@style/TopicLabel"
+                android:text="@string/support" />
+        </LinearLayout>
+    </GridLayout>
+</LinearLayout>
