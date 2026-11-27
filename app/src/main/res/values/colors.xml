@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="page_background">#FFF8FF</color>
+    <color name="green">#1B5E20</color>
+    <color name="light_green">#66BB6A</color>
+    <color name="banner_shade">#99000000</color>
 </resources>

@@ -14,10 +14,7 @@
         <item name="android:layout_height">0dp</item>
         <item name="android:layout_weight">4</item>
         <item name="android:scaleType">fitCenter</item>
-        <item name="android:background">?android:attr/colorButtonNormal</item>
-        <item name="android:layout_marginStart">?android:attr/listPreferredItemPaddingStart</item>
-        <item name="android:layout_marginEnd">?android:attr/listPreferredItemPaddingEnd</item>
-        <item name="android:layout_marginTop">?android:attr/listPreferredItemPaddingStart</item>
+        <item name="android:background">@drawable/topic_button</item>
     </style>
 
     <style name="TopicLabel">
@@ -26,5 +23,7 @@
         <item name="android:layout_weight">1</item>
         <item name="android:gravity">center</item>
         <item name="android:textAppearance">?android:attr/textAppearanceMedium</item>
+        <item name="android:background">@color/green</item>
+        <item name="android:textColor">@android:color/white</item>
     </style>
 </resources>
