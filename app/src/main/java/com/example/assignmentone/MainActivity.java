@@ -15,35 +15,30 @@ public class MainActivity extends Activity {
 
     // If you rename one of these handlers, update its name in both home layouts too.
     public void showFacilities(View view) {
-        showClicked(R.string.facilities);
-        openTopic(0);
+        openTopic(view, 0);
     }
 
     public void showEvents(View view) {
-        showClicked(R.string.events);
-        openTopic(1);
+        openTopic(view, 1);
     }
 
     public void showClubs(View view) {
-        showClicked(R.string.clubs);
-        openTopic(2);
+        openTopic(view, 2);
     }
 
     public void showSupport(View view) {
-        showClicked(R.string.support);
-        openTopic(3);
-    }
-
-    private void showClicked(int label) {
-        String message = getString(R.string.topic_clicked, getString(label));
-        Toast.makeText(this, message, Toast.LENGTH_SHORT).show();
+        openTopic(view, 3);
     }
 
     /**
-     * The detail screen can use the topic number to find the text and icon.
+     * The detail screen uses the topic number to find the text and icon.
+     * @param button the button that was tapped
      * @param topic which topic to show (0 to 3)
      */
-    private void openTopic(int topic) {
+    private void openTopic(View button, int topic) {
+        String message = getString(R.string.topic_clicked, button.getContentDescription());
+        Toast.makeText(this, message, Toast.LENGTH_SHORT).show();
+
         Intent intent = new Intent(this, DetailActivity.class);
         intent.putExtra(DetailActivity.EXTRA_TOPIC, topic);
         startActivity(intent);
