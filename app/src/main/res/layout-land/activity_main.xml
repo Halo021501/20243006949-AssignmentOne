@@ -47,6 +47,7 @@
                 android:id="@+id/facilities_button"
                 style="@style/TopicButton"
                 android:contentDescription="@string/facilities"
+                android:onClick="showFacilities"
                 android:src="@drawable/img_btn_facilities" />
 
             <TextView
@@ -60,6 +61,7 @@
                 android:id="@+id/events_button"
                 style="@style/TopicButton"
                 android:contentDescription="@string/events"
+                android:onClick="showEvents"
                 android:src="@drawable/img_btn_events" />
 
             <TextView
@@ -73,6 +75,7 @@
                 android:id="@+id/clubs_button"
                 style="@style/TopicButton"
                 android:contentDescription="@string/clubs"
+                android:onClick="showClubs"
                 android:src="@drawable/img_btn_clubs" />
 
             <TextView
@@ -86,6 +89,7 @@
                 android:id="@+id/support_button"
                 style="@style/TopicButton"
                 android:contentDescription="@string/support"
+                android:onClick="showSupport"
                 android:src="@drawable/img_btn_support" />
 
             <TextView
