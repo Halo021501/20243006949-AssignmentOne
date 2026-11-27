@@ -4,6 +4,8 @@ import android.app.Activity;
 import android.os.Bundle;
 
 public class DetailActivity extends Activity {
+    static final String EXTRA_TOPIC = "com.example.assignmentone.TOPIC";
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);

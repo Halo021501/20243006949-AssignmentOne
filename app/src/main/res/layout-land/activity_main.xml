@@ -19,6 +19,7 @@
             android:tintMode="src_atop"
             android:src="@drawable/img_main_banner" />
 
+        <!-- At 40sp, the title can get taller than the banner. You can scroll to read the rest. -->
         <ScrollView
             android:layout_width="match_parent"
             android:layout_height="match_parent"

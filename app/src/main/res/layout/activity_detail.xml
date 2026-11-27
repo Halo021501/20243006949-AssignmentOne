@@ -62,6 +62,7 @@
             android:textAppearance="?android:attr/textAppearanceMedium"
             android:textStyle="bold" />
 
+        <!-- While you scroll through the description, the topic name and title stay put. -->
         <ScrollView
             android:id="@+id/detail_scroll"
             android:layout_width="match_parent"

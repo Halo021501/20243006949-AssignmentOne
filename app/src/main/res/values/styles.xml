@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Start each cell at 0dp and let the weights split the space evenly in either layout. -->
     <style name="TopicCell">
         <item name="android:layout_width">0dp</item>
         <item name="android:layout_height">0dp</item>
